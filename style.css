@@ -1,0 +1,77 @@
+* {
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+
+section {
+    padding: 24px;
+}
+
+form {
+    padding: 24px;
+    border: 1px solid lightgray;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.input-div {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-style {
+    padding: 8px 4px;
+    border-radius: 6px;
+    border: 1px solid grey;
+}
+
+.submit-btn {
+    background-color: #045e79;
+    color: white;
+    font-weight: bold;
+}
+
+ul {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.li-style {
+    padding: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 4px;
+    border-radius: 12px;
+    border: 1px solid lightgray;
+}
+
+.btn-div {
+    display: flex;
+    gap: 8px;
+}
+
+.btn {
+    padding: 8px 12px;
+    border-radius: 8px;
+    border: none;
+    font-family: "Vazirmatn", Tahoma, Arial, sans-serif;
+}
+
+.btn-edit {
+    background-color: #0a6907;
+    color: white;
+    font-weight: bold;
+}
+
+.btn-delete {
+    background-color: #f3e1e1;
+    color: #9a3a3a;
+    border: 1px solid #9a3a3a;
+    font-weight: bold;
+}
